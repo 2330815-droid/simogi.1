@@ -162,7 +162,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     </form>
 
     <a class="register" href="registro.php">¿No tienes cuenta? Regístrate aquí</a>
-    <a href="index.php" class="back">⟵ Volver al inicio</a>
+    <a href="index.html" class="back">⟵ Volver al inicio</a>
 </div>
 
 </body>

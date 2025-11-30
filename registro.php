@@ -130,7 +130,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         <button type="submit">Registrarme</button>
     </form>
 
-    <a href="index.php" class="back">⟵ Volver al inicio</a>
+    <a href="index.html" class="back">⟵ Volver al inicio</a>
 </div>
 
 </body>

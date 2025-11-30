@@ -1,0 +1,14 @@
+<?php
+$patron_id = $_SESSION['id_patron']; // ID del patrón
+$nombre = $_POST['nombre'];
+$cantidad = $_POST['cantidad'];
+$minimo = $_POST['minimo'];
+
+// Buscar el último id_local para este patrón
+$result = $conn->query("SELECT MAX(id_local) AS max_id FROM fertilizantes WHERE id_patron = $patron_id");
+$row = $result->fetch_assoc();
+$id_local = $row['max_id'] + 1;
+
+// Insertar el nuevo fertilizante
+$conn->query("INSERT INTO fertilizantes (id_patron, id_local, nombre, cantidad_actual, minimo) VALUES ($patron_id, $id_local, '$nombre', $cantidad, $minimo)");
+?>
